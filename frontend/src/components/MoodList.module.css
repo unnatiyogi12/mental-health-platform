@@ -1,0 +1,44 @@
+.moodListContainer {
+  margin: 2rem auto;
+  width: 400px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.moodListTitle {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: #777;
+}
+
+.moodList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.moodItem {
+  display: flex;
+  align-items: center;
+  padding: 0.6rem;
+  border-bottom: 1px solid #eee;
+}
+
+.moodEmoji {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+}
+
+.moodNotes {
+  flex: 1;
+  font-size: 1rem;
+  color: #555;
+}
